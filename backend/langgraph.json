@@ -1,0 +1,8 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "lifebuddy_agent": "./app/agent/agent.py:graph"
+  },
+  "env": "./.env",
+  "stream_mode": true
+}
